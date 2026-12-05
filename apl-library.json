@@ -1,0 +1,20 @@
+{
+  "name": "pgzip",
+  "package": "pgzip",
+  "version": "1.0.0",
+  "title": "مكتبة pgzip — مكتبة pgzip للغة APL للغة APL",
+  "description": "مكتبة pgzip للغة APL. كلمات عربية للغة APL تلف حزمة pgzip.",
+  "entry": "pgzip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pgzip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pgzip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pgzip"
+}
